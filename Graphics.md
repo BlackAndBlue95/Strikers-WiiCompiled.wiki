@@ -21,10 +21,11 @@ machines.
 - **Scaled EFB copies** (on), as Dolphin's *Scaled EFB Copy*: the game builds several effects from
   copies of the screen (bloom, depth of field in replays and cutscenes, heat haze, blur). On, those
   copies are made at your internal resolution: sharper, but the blurs get weaker the higher you go.
-  Off, they stay at the Wii's native size, so those effects look as on a Wii at any resolution (the
-  rest of the picture stays at full resolution).
-- **Disable copy filter** (on): skips the Wii's vertical flicker filter on the final image, for a
-  sharper picture.
+  Off, they stay at the Wii's native size, so those effects look as on a Wii at any resolution. Heat
+  haze (Lava Pit, Sand Tomb) and impact ripples (Hammer Bro's hammers, Shy Guy's rocket) redraw the
+  whole 3D view from such a copy, so while one plays, the scene shows at native size too.
+- **Disable copy filter** (on): skips the Wii's vertical smoothing filter, on the final image and on
+  the screen copies effects are built from, for a sharper picture.
 - **Skip draws while shaders compile** (on): a new effect's first frames are skipped while its
   shader compiles, instead of the game stalling.
 - **Show FPS**: the frame counter in the corner.
