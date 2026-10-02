@@ -31,6 +31,19 @@ machines.
 - **Show FPS**: the frame counter in the corner.
 - **Display mode**: windowed, borderless fullscreen or exclusive fullscreen.
 
+## Custom textures
+
+Texture packs made for Dolphin work as they are. Turn on **F10 > Graphics > Custom textures**, click
+**Open the custom textures folder** and copy the pack's files into it (a Dolphin pack lives in
+Dolphin's `Load/Textures/R4QE01/`; copying that whole folder in is fine). Packs must be for the USA
+disc, `R4QE01`. The folder is read when the game starts, so restart it after adding files; F10 then
+shows how many custom textures it found.
+
+To make your own, also turn on **Dump textures**: every texture the game shows that has no
+replacement yet is saved to the dumps folder (**Open the dumps folder**), named as its replacement
+must be (`tex1_<width>x<height>_<hash>_<format>`). Edit one, save it as `.png` or `.dds` under the
+same name in the custom textures folder, and restart. Replacements can be larger than the original.
+
 ## Config.toml only
 
 - `graphics_api`: `auto` (the default) picks the backend for you. macOS only has `metal` and Linux
