@@ -26,6 +26,11 @@ match, and on an Xbox-style pad they sit where a Switch controller's would (bott
 Buttons can be rebound per controller in the **F10** settings bar, which also has resolution,
 FPS counter, volume and the [[Tweaks]]. Settings are saved to `Config.toml` straight away.
 
+The game's **rumble** reaches controllers that can vibrate (GameCube controllers on the adapter
+too); turn it off in **F10 > Controllers > Rumble**. Where the game wants a pointer, the left stick
+moves it (with the Menu navigation tweak it jumps between buttons instead); **Pointer speed** there
+sets how fast.
+
 Real Wii Remotes use the game's original controls (see [[Wii Remotes]]).
 
 **GameCube controllers** work through the official Wii U / Switch GameCube adapter (WUP-028), or

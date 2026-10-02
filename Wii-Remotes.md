@@ -14,7 +14,10 @@ Windows' Bluetooth settings works too. On other systems, pair it in the system's
 (1+2 or SYNC, leave any PIN empty).
 You need a sensor bar (or any IR source) for the pointer. If it sits above your screen rather than
 below, tick **F10 > Wii Remotes (Bluetooth) > Sensor bar is above the screen** (like the Wii's sensor bar setting) so the
-pointer lines up with where you aim. The HOME Menu's Wii Menu and Reset options close the game.
+pointer lines up with where you aim. If the pointer drops out far from the sensor bar, raise
+**IR sensitivity** (1-5, the Wii's setting, 3 by default); lower it if lamps or reflections throw it
+off. The remote's **rumble** works as on the Wii and can be turned off in **F10 > Controllers >
+Rumble**. The HOME Menu's Wii Menu and Reset options close the game.
 
 **Mayflash DolphinBar:** use it in **mode 4**, its Wii Remote mode (the same mode Dolphin needs),
 and sync the remotes to the bar. In the other modes it presents remotes as mouse, keyboard or
