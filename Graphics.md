@@ -15,9 +15,11 @@ machines.
   3D view fills any window: it gets wider (Hor+) in windows wider than 16:9 and taller (Vert+) in
   narrower ones, while menus and the HUD stay on the game's 16:9 canvas. With `widescreen = false`
   in `Config.toml` the game runs in 4:3 instead.
-- **Frame rate**: 60 or 120 FPS. 120 isn't interpolation: matches are simulated on a fixed clock
-  and drawn between its steps, so twice as many frames are really rendered at normal game speed. It
-  needs a high refresh rate display (a ProMotion MacBook, a 120 Hz+ monitor) and uses more power.
+- **Frame rate**: 30, 60, 120, 144, 160 or 165 FPS, or **Match the display** (its refresh rate).
+  It isn't interpolation: matches are simulated on a fixed clock and drawn between its steps, so
+  every frame is really rendered at normal game speed. Above 60 needs a display that refreshes that
+  fast (a ProMotion MacBook, a 120 Hz+ monitor) and uses more power; 30 halves the work on slow
+  machines. Exclusive fullscreen picks the display mode closest to the frame rate.
 - **Scaled EFB copies** (on), as Dolphin's *Scaled EFB Copy*: the game builds several effects from
   copies of the screen (bloom, depth of field in replays and cutscenes, heat haze, blur). On, those
   copies are made at your internal resolution: sharper, but the blurs get weaker the higher you go.
