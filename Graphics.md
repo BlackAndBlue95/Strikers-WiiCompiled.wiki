@@ -1,11 +1,11 @@
 # Graphics
 
-Everything here is in the **F10** settings bar and saved to `Config.toml` (under `[video]`) as soon
-as you change it.
+Everything here is in the **Graphics** tab of the settings window (**F10**) and saved to `Config.toml`
+(under `[video]`) as soon as you change it.
 
 ## Resolution
 
-**F10 > Resolution** sets the internal resolution: **Auto** (the window's own pixels), **Native
+**F10 > Graphics > Resolution** sets the internal resolution: **Auto** (the window's own pixels), **Native
 (1x)** (what a Wii renders), or 1.5x to 8x. Higher is sharper and heavier: 8x is too much for many
 machines.
 

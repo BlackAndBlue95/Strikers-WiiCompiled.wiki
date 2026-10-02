@@ -23,8 +23,9 @@ match, and on an Xbox-style pad they sit where a Switch controller's would (bott
 | **D-pad** | Charged's D-pad moves | Charged's D-pad moves |
 | **Start** | Pause | Pause |
 
-Buttons can be rebound per controller in the **F10** settings bar, which also has resolution,
-FPS counter, volume and the [[Tweaks]]. Settings are saved to `Config.toml` straight away.
+Buttons can be rebound per controller in **F10 > Controllers** (F10 opens the settings window, which
+also has graphics, audio, Wii Remotes, the [[Tweaks]] and mods). Settings are saved to `Config.toml`
+straight away.
 
 The game's **rumble** reaches controllers that can vibrate (GameCube controllers on the adapter
 too); turn it off in **F10 > Controllers > Rumble**. Where the game wants a pointer, the left stick
