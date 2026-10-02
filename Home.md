@@ -8,6 +8,7 @@ pages have the details.
 - **[[Controls]]**: the gamepad layout, rebinding, GameCube controllers.
 - **[[Wii Remotes]]**: real Wii Remotes over Bluetooth, the sensor bar, the DolphinBar.
 - **[[Graphics]]**: resolution, frame rate, widescreen and the other video options.
+- **[[Audio]]**: volume for music, sound effects, voices, menus and cutscenes.
 - **[[Tweaks]]**: every switch under **F10 > Tweaks**.
 - **[[How the Port Works]]**: how WiiCompiled was retargeted at Strikers Charged.
 - **[[FAQ]]**

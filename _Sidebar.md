@@ -4,6 +4,7 @@
 - [[Controls]]
 - [[Wii Remotes]]
 - [[Graphics]]
+- [[Audio]]
 - [[Tweaks]]
 - [[How the Port Works]]
 - [[FAQ]]
