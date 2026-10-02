@@ -7,7 +7,7 @@ as you change it.
 
 **F10 > Resolution** sets the internal resolution: **Auto** (the window's own pixels), **Native
 (1x)** (what a Wii renders), or 1.5x to 8x. Higher is sharper and heavier: 8x is too much for many
-machines. With a frame rate above 60, 6x and 8x drop to 4x.
+machines.
 
 ## Graphics menu
 
