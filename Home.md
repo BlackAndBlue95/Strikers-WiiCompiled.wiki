@@ -9,7 +9,7 @@ pages have the details.
 - **[[Wii Remotes]]**: real Wii Remotes over Bluetooth, the sensor bar, the DolphinBar.
 - **[[Graphics]]**: resolution, frame rate, widescreen and the other video options.
 - **[[Audio]]**: volume for music, sound effects, voices, menus and cutscenes.
-- **[[Tweaks]]**: every switch under **F10 > Tweaks**.
+- **[[Tweaks]]**: every tweak, under **F10 > Tweaks** and the Strikers Tweaks pack in **F10 > Mods**.
 - **[[Mods]]**: Riivolution packs, here, in Dolphin and on a Wii: Super Team, GameCube controllers.
 - **[[How the Port Works]]**: how WiiCompiled was retargeted at Strikers Charged.
 - **[[FAQ]]**

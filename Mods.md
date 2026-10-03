@@ -11,6 +11,13 @@ off brings the original game back.
 
 ## The packs
 
+### Strikers Tweaks
+
+This port's gameplay and menu tweaks, each an option: skip intro, fast menus, unlock everything, win
+by 2, the NK bug fix, no Mega Strikes with controllers and more ([[Tweaks]] has them all). The port's
+build installs it and its options are in **F10 > Mods**, where a change applies at once; in Dolphin
+and on a Wii, the same options apply at the next launch.
+
 ### Super Team
 
 Super Mario Strikers' robot team as a captain of its own. On captain select, **-** and **+** (or
@@ -34,18 +41,18 @@ Wii Remote is connected on that channel. Menus are navigated with the D-pad and 
 selects, **B** goes back, **L**/**R** page), and matches use Super Mario Strikers' GameCube controls,
 as on [[Controls]].
 
-Defending a Mega Strike takes a Wii Remote's pointer, which a GameCube controller can't give.
+Defending a Mega Strike takes a Wii Remote's pointer, which a GameCube controller can't give:
+Strikers Tweaks' **No Mega Strikes with controllers** turns them off while one plays.
 
 ### Strikers Mod Loader
 
 On a Wii and in Dolphin, the packs' code is loaded by the Strikers Mod Loader, a small pack of its
-own: put it next to Super Team and GameCube controllers. This port builds the code in instead and
-doesn't need it.
+own: put it next to the others. This port builds the code in instead and doesn't need it.
 
 ## Installing a pack
 
 A pack comes laid out like a Wii's SD card: a `riivolution` folder with its XML file, and its own
-folder beside it (`superteam/`, `gamecube/`, `strikersloader/`). Every pack here is for the USA disc
+folder beside it (`tweaks/`, `superteam/`, `gamecube/`, `strikersloader/`). Every pack here is for the USA disc
 (`R4QE01`, revision 1), the one this port uses.
 
 ### In this port
@@ -63,8 +70,10 @@ folder beside it (`superteam/`, `gamecube/`, `strikersloader/`). Every pack here
    Windows): the pack's code is built into the game.
 3. Start the game: **F10 > Mods** lists the packs and their options.
 
-A change in **F10 > Mods** applies the next time the game starts; for a pack with code, after the
-next build too (F10 says when the build no longer matches the packs).
+A change in **F10 > Mods** applies the next time the game starts, or at once for an option that only
+adds files (each of the Strikers Tweaks). Adding, removing or turning off a pack with code takes the
+next build too (F10 says when the build no longer matches the packs). The build installs and updates
+Strikers Tweaks itself: turn it off in F10 rather than deleting it.
 
 ### In Dolphin
 
