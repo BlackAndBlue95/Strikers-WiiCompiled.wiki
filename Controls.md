@@ -28,7 +28,8 @@ also has graphics, audio, Wii Remotes, the [[Tweaks]] and mods). Settings are sa
 straight away.
 
 The game's **rumble** reaches controllers that can vibrate (GameCube controllers on the adapter
-too); turn it off in **F10 > Controllers > Rumble**. Where the game wants a pointer, the left stick
+too); turn it off in **F10 > Controllers > Rumble** (Wii Remotes have their own switch, under
+**F10 > Wii Remotes**). Where the game wants a pointer, the left stick
 moves it (with the Menu navigation tweak it jumps between buttons instead); **Pointer speed** there
 sets how fast.
 
