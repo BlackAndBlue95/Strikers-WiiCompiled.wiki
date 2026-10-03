@@ -36,5 +36,6 @@ Real Wii Remotes use the game's original controls (see [[Wii Remotes]]).
 
 **GameCube controllers** work through the official Wii U / Switch GameCube adapter (WUP-028), or
 a third-party adapter switched to its Wii U mode. As with Dolphin, on Windows the adapter must be
-switched to the WinUSB driver once with [Zadig](https://zadig.akeo.ie/).
+switched to the WinUSB driver once with [Zadig](https://zadig.akeo.ie/). On a real Wii, or in
+Dolphin, the GameCube controllers pack plays them the same way ([[Mods]]).
 

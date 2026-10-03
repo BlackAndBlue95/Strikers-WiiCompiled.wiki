@@ -10,8 +10,9 @@ pages have the details.
 - **[[Graphics]]**: resolution, frame rate, widescreen and the other video options.
 - **[[Audio]]**: volume for music, sound effects, voices, menus and cutscenes.
 - **[[Tweaks]]**: every switch under **F10 > Tweaks**.
+- **[[Mods]]**: Riivolution packs, here, in Dolphin and on a Wii: Super Team, GameCube controllers.
 - **[[How the Port Works]]**: how WiiCompiled was retargeted at Strikers Charged.
 - **[[FAQ]]**
 
-Making and installing mods is documented in the repository itself, next to the code it describes:
+Making mods is documented in the repository itself, next to the code it describes:
 [docs/modding](https://github.com/BlackAndBlue95/Strikers-WiiCompiled/tree/main/docs/modding).

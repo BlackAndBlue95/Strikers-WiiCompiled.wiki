@@ -6,6 +6,7 @@
 - [[Graphics]]
 - [[Audio]]
 - [[Tweaks]]
+- [[Mods]]
 - [[How the Port Works]]
 - [[FAQ]]
-- [Modding docs](https://github.com/BlackAndBlue95/Strikers-WiiCompiled/tree/main/docs/modding)
+- [Making mods](https://github.com/BlackAndBlue95/Strikers-WiiCompiled/tree/main/docs/modding)
