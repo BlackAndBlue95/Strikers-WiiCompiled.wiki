@@ -17,9 +17,10 @@ below, tick **F10 > Wii Remotes > Sensor bar is above the screen** (like the Wii
 pointer lines up with where you aim. **IR sensitivity** (1.0-5.0, 3 by default; the whole numbers
 are the Wii's five levels, with tenths in between) is how dim a light the remote's camera still takes
 for a sensor bar dot: raise it if the pointer drops out far from the sensor bar, lower it if lamps,
-sunlight or reflections throw it off. It doesn't change the pointer's speed, and with a sensor bar or
-DolphinBar at a normal distance every setting sees the bar the same; `console.log` notes each change
-a remote takes (`Wii Remote 1: IR sensitivity 3.5`). The remote's **rumble** works as on the Wii and
+sunlight or reflections throw it off. With a sensor bar or DolphinBar at a normal distance every
+setting sees the bar the same; `console.log` notes each change a remote takes (`Wii Remote 1: IR
+sensitivity 3.5`). How far the pointer moves is **Pointer speed** (0.50x-2.00x, 1.00x the Wii's):
+above 1 a small move of the remote covers the screen, below 1 it takes a bigger one. The remote's **rumble** works as on the Wii and
 has its own switch, **F10 > Wii Remotes > Rumble**. The HOME Menu's Wii Menu and Reset options close
 the game.
 
